@@ -2,6 +2,9 @@ module github.com/alireza0/s-ui
 
 go 1.27.5
 
+// Keep the upstream sing revision and buffer HTTP 407 challenges for FFmpeg.
+replace github.com/sagernet/sing => github.com/Index103000/sing v0.9.7-0.20261215065025-7151e5119da6.proxyauth.1
+
 require (
 	github.com/anytls/sing-anytls v0.0.13
 	github.com/gin-contrib/gzip v1.2.11
